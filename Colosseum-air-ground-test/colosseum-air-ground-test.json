@@ -1,0 +1,33 @@
+{
+	"SeeDocsAt": "https://github.com/Microsoft/AirSim/blob/master/docs/settings.md",
+	"SettingsVersion": 1.2,
+	
+	"ClockSpeed": 1,
+	"SimMode": "Both",
+	"Vehicles": {
+	  "Warthog1": {
+		"Type": "Warthog",
+		"X": 0,
+		"Y": 0,
+		"Z": -2
+	  },
+	  "Warthog2": {
+		"Type": "Warthog",
+		"X": 10,
+		"Y": 10,
+		"Z": -2
+	  },
+	  "Drone1": {
+		"Type": "SimpleFlight",
+		"X": 0,
+		"Y": 2,
+		"Z": -7
+	  },
+	  "Drone2": {
+		"Type": "SimpleFlight",
+		"X": 10,
+		"Y": 5,
+		"Z": -7
+	  }
+	}
+  }

@@ -1,0 +1,29 @@
+{
+	"SettingsVersion": 1.2,
+	"SimMode": "Car",
+	"PawnPaths": {
+    "BareboneCar": {"PawnBP": "Class'/AirSim/VehicleAdv/Vehicle/VehicleAdvPawn.VehicleAdvPawn_C'"},
+	"SUV": {"PawnBP": "Class'/AirSim/VehicleAdv/SUV/SuvCarPawn.SuvCarPawn_C'"}
+  },
+	"Vehicles": {
+	  "Car_1": {
+		"VehicleType": "PhysXCar",
+		"PawnPath": "BareboneCar",
+		"X": 2, "Y": 8, "Z": 0
+	  },
+	  "Car_2": {
+		"VehicleType": "PhysXCar",
+		"PawnPath": "SUV",
+		"X": 0, "Y": 2, "Z": 0
+		
+	  },
+	  "Car_3": {
+		"VehicleType": "PhysXCar",
+		"PawnPath": "BareboneCar",
+		"X": 0, "Y": 4, "Z": 0
+	  }
+
+	},
+	"RpcEnabled": true
+  }
+  
