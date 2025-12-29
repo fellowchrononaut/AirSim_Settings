@@ -1,0 +1,101 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "Car",
+  "PawnPaths": {
+    "BareboneCar": {"PawnBP": "Class'/AirSim/VehicleAdv/Vehicle/VehicleAdvPawn.VehicleAdvPawn_C'"},
+    "DefaultCar": {"PawnBP": "Class'/AirSim/VehicleAdv/SUV/SuvCarPawn.SuvCarPawn_C'"},
+    "DefaultQuadrotor": {"PawnBP": "Class'/AirSim/Blueprints/BP_FlyingPawn.BP_FlyingPawn_C'"},
+    "DefaultComputerVision": {"PawnBP": "Class'/AirSim/Blueprints/BP_ComputerVisionPawn.BP_ComputerVisionPawn_C'"}
+  },
+  "Vehicles": {
+    "SUV1": {
+      "VehicleType": "PhysXCar",
+      "AutoCreate": true,
+      "DefaultVehicleState": "Armed",
+      "EnableCollisionPassthrough": false,
+      "PawnPath": "DefaultCar",
+      "Cameras": {
+        "front_center": {
+          "CaptureSettings": [
+            {
+              "ImageType": 0,
+              "Width": 640,
+              "Height": 480,
+              "FOV_Degrees": 90
+            },
+            {
+              "ImageType": 5,
+              "Width": 640,
+              "Height": 480,
+              "FOV_Degrees": 90
+            },
+            {
+              "ImageType": 2,
+              "Width": 640,
+              "Height": 480,
+              "FOV_Degrees": 90,
+              "AutoExposureSpeed": 100,
+              "AutoExposureBias": 1,
+              "AutoExposureMaxBrightness": 0.75,
+              "AutoExposureMinBrightness": 0.15,
+              "MotionBlurAmount": 0
+            }
+          ],
+          "X": 0.5,
+          "Y": 0,
+          "Z": -3.0,
+          "Pitch": 0,
+          "Roll": 0,
+          "Yaw": 0
+        }
+      }
+    }
+  },
+  "SubWindows": [
+    {
+      "WindowID": 0,
+      "ImageType": 0,
+      "CameraName": "front_center",
+      "VehicleName": "SUV1",
+      "Visible": true
+    },
+    {
+      "WindowID": 1,
+      "ImageType": 5,
+      "CameraName": "front_center",
+      "VehicleName": "SUV1",
+      "Visible": true
+    },
+    {
+      "WindowID": 2,
+      "ImageType": 3,
+      "CameraName": "front_center",
+      "VehicleName": "SUV1",
+      "Visible": true
+    }
+  ],
+  "Recording": {
+    "RecordOnMove": false,
+    "RecordInterval": 0.05,
+    "Cameras": [
+      {
+        "CameraName": "front_center",
+        "ImageType": 0,
+        "PixelsAsFloat": false,
+        "Compress": true
+      },
+      {
+        "CameraName": "front_center",
+        "ImageType": 5,
+        "PixelsAsFloat": false,
+        "Compress": true
+      },
+      {
+        "CameraName": "front_center",
+        "ImageType": 2,
+        "PixelsAsFloat": false,
+        "Compress": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "SettingsVersion": 1.0,
+  "SimMode": "UrdfBot",
+  "PawnPaths": {
+      "UrdfBot": {
+          "UrdfFile": "D:/Workbench/EXECO/UrdfSim-master/Examples/UrdfBot/LunabotFromMesh.xml"
+      }
+  },
+  "Vehicles": {
+      "UrdfBot": {
+          "VehicleType": "UrdfBot",
+          "X": 12,
+          "Y": 50,
+          "Z": -1,          
+          "DebugSymbolScale": 10,
+          "CollisionBlacklist": [
+              {
+                  "BotMesh": "front_right_wheel", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "back_right_wheel", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "front_left_wheel", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "back_left_wheel", 
+                  "ExternalActorRegex": "Ground"
+              }
+          ],
+          "Cameras": {
+              "Follow": {
+                  "X": -300, 
+                  "Y": 30, 
+                  "Z": 200,
+                  "Pitch": -30, 
+                  "Roll": 0, 
+                  "Yaw": 0,
+                  "AttachLink": "top_ring"
+              },
+              "TopBar": {
+                  "X": 5,
+                  "Y": 30,
+                  "Z": 120,
+                  "Pitch": 0,
+                  "Roll": 0,
+                  "Yaw": 0,
+                  "AttachLink": "top_ring"
+              }
+          },
+          "Sensors": {
+              "BodyImu": {
+                  "SensorType": 2,
+                  "AttachLink": "top_ring",
+                  "Enabled": true
+              },
+              "BaseLidar": {
+                  "SensorType": 6,
+                  "AttachLink": "top_ring",
+                  "Enabled": true,
+                  "Range": 600,
+                  "NumberOfChannels": 16, 
+                  "RotationsPerSecond": 1,
+                  "VerticalFOVUpper": 8,
+                  "VerticalFOVLower": -7,
+                  "X": 30,
+                  "Y": 30,
+                  "Z": 35,
+                  "Roll": 0,
+                  "Pitch": 0,
+                  "Yaw": 0,
+                  "DrawDebugPoints": true,
+                  "PointsPerSecond": 1000,
+                  "IgnorePawnCollision": false
+              }
+          }
+      }  
+  },
+  "SubWindows": [
+    {
+      "WindowID": 0,
+      "ImageType": 0,
+      "CameraName": "TopBar",
+      "VehicleName": "UrdfBot",
+      "Visible": true
+    },
+    {
+      "WindowID": 1,
+      "ImageType": 5,
+      "CameraName": "TopBar",
+      "VehicleName": "UrdfBot",
+      "Visible": true
+    },
+    {
+      "WindowID": 2,
+      "ImageType": 3,
+      "CameraName": "TopBar",
+      "VehicleName": "UrdfBot",
+      "Visible": true
+    }
+  ]
+}

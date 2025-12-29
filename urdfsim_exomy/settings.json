@@ -1,0 +1,88 @@
+{
+  "SettingsVersion": 1.0,
+  "SimMode": "UrdfBot",
+  "PawnPaths": {
+      "UrdfBot": {
+          "UrdfFile": "D:/Workbench/Exomy/reconstructed_exomy_model.xml"
+      }
+  },
+  "Vehicles": {
+      "UrdfBot": {
+          "VehicleType": "UrdfBot",
+          "DebugSymbolScale": 10,
+          "CollisionBlacklist": [
+              {
+                  "BotMesh": "DRV_LR_link", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "DRV_RR_link", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "DRV_RF_link", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "DRV_RM_link", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                  "BotMesh": "DRV_LF_link", 
+                  "ExternalActorRegex": "Ground"
+              },
+              {
+                "BotMesh": "DRV_LM_link", 
+                "ExternalActorRegex": "Ground"
+              }
+
+          ],
+          "Cameras": {
+              "Follow": {
+                  "X": -300, 
+                  "Y": 30, 
+                  "Z": 200,
+                  "Pitch": -30, 
+                  "Roll": 0, 
+                  "Yaw": 0,
+                  "AttachLink": "cam_link"
+              },
+              "TopBar": {
+                  "X": 5,
+                  "Y": 30,
+                  "Z": 120,
+                  "Pitch": 0,
+                  "Roll": 0,
+                  "Yaw": 0,
+                  "AttachLink": "cam_link"
+              }
+          },
+          "Sensors": {
+              "BodyImu": {
+                  "SensorType": 2,
+                  "AttachLink": "base_link",
+                  "Enabled": true
+              },
+              "BaseLidar": {
+                  "SensorType": 6,
+                  "AttachLink": "base_link",
+                  "Enabled": true,
+                  "Range": 600,
+                  "NumberOfChannels": 16, 
+                  "RotationsPerSecond": 1,
+                  "VerticalFOVUpper": 8,
+                  "VerticalFOVLower": -7,
+                  "X": 30,
+                  "Y": 30,
+                  "Z": 35,
+                  "Roll": 0,
+                  "Pitch": 0,
+                  "Yaw": 0,
+                  "DrawDebugPoints": true,
+                  "PointsPerSecond": 1000,
+                  "IgnorePawnCollision": false
+              }
+          }
+      }
+  }
+}

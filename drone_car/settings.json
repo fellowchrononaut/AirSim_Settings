@@ -1,0 +1,192 @@
+{
+	"SettingsVersion": 1.2,
+	"SimMode": "Multirotor",
+	"ClockType": "ScalableClock",
+	"ShowLosDebugLines": true,
+	"Pawnpaths": {
+    		"DefaultCar": {"PawnBP": "Class'/AirSim/VehicleAdv/Vehicle/VehicleAdvPawn.VehicleAdvPawn_C'"}
+    	},	
+
+
+	"Vehicles": {
+		"Drone_1": {
+			"VehicleType": "PX4Multirotor",
+			"X": 0, "Y": 5, "Z": 0,
+            		"UseSerial": false,
+            		"LockStep": true,
+            		"UseTcp": true,
+            		"TcpPort": 4560,
+            		"ControlPortLocal": 14540,
+            		"ControlPortRemote": 14580,
+					"LocalHostIp": "172.24.176.1",
+            		"Sensors":{
+                		"Barometer":{
+                    		"SensorType": 1,
+                    		"Enabled": true,
+                    		"PressureFactorSigma": 0.0001825
+                		}
+            		},
+            		"Parameters": {
+                	"NAV_RCL_ACT": 0,
+                	"NAV_DLL_ACT": 0,
+                	"COM_OBL_ACT": 1,
+                	"LPE_LAT": 47.641468,
+                	"LPE_LON": -122.140165
+            		},
+            		"Cameras": {
+				"center": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 640,
+				      "Height": 480,
+				      "FOV_Degrees": 27,
+				      "DepthOfFieldFstop": 2.8,
+				      "DepthOfFieldFocalDistance": 200.0, 
+				      "DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5
+				    },
+					{
+						"PublishToRos": 1,
+						"ImageType": 1,
+						"Width": 640,
+						"Height": 480,
+						"FOV_Degrees": 27,
+						"DepthOfFieldFstop": 2.8,
+						"DepthOfFieldFocalDistance": 200.0, 
+						"DepthOfFieldFocalRegion": 200.0,
+						"TargetGamma": 1.5
+					},
+					{
+						"pixels_as_float": true,
+						"PublishToRos": 1,
+						"ImageType": 3,
+						"Width": 640,
+						"Height": 480,
+						"FOV_Degrees": 27,
+						"DepthOfFieldFstop": 2.8,
+						"DepthOfFieldFocalDistance": 200.0, 
+						"DepthOfFieldFocalRegion": 200.0,
+						"TargetGamma": 1.5
+					},
+					{
+						"PublishToRos": 1,
+						"ImageType": 2,
+						"Width": 640,
+						"Height": 480,
+						"FOV_Degrees": 27,
+						"DepthOfFieldFstop": 2.8,
+						"DepthOfFieldFocalDistance": 200.0, 
+						"DepthOfFieldFocalRegion": 200.0,
+						"TargetGamma": 1.5
+					},
+					{
+						"PublishToRos": 1,
+						"ImageType": 5,
+						"Width": 640,
+						"Height": 480,
+						"FOV_Degrees": 27,
+						"DepthOfFieldFstop": 2.8,
+						"DepthOfFieldFocalDistance": 200.0, 
+						"DepthOfFieldFocalRegion": 200.0,
+						"TargetGamma": 1.5
+					}
+				  ],
+				  "X": 0.50, "Y": 0, "Z": 0.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				},
+				"left": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 672,
+				      "Height": 376,
+				      "FOV_Degrees": 90,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": -0.06, "Z": 0.10,
+				  "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0
+				},
+				"right": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 672,
+				      "Height": 376,
+				      "FOV_Degrees": 90,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": 0.06, "Z": 0.10,
+				  "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0
+				}
+			      }	
+		},
+		"Car_1": {
+			"VehicleType": "PhysxCar",
+			"RC": { "RemoteControlID": -1, 
+				"AllowAPIWhenDisconnected": false, 
+				"AllowAPIAlways": false,
+				"EnableApiControl": false
+				 },
+			"X": 0, "Y": 7, "Z": 0,
+			"Cameras": {
+				"center_car": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 640,
+				      "Height": 480,
+				      "FOV_Degrees": 27,
+				      "DepthOfFieldFstop": 2.8,
+				      "DepthOfFieldFocalDistance": 200.0, 
+				      "DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": 0, "Z": 0.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				},
+				"left_car": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 672,
+				      "Height": 376,
+				      "FOV_Degrees": 90,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": -0.06, "Z": 0.10,
+				  "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0
+				},
+				"right_car": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 672,
+				      "Height": 376,
+				      "FOV_Degrees": 90,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": 0.06, "Z": 0.10,
+				  "Pitch": 0.0, "Roll": 0.0, "Yaw": 0.0
+				}
+			      }		
+		}
+	},
+	"SubWindows": [
+    		{"WindowID": 0, "ImageType": 0, "CameraName": "left", "VehicleName": "Drone_1", "Visible": true},
+    		{"WindowID": 1, "ImageType": 3, "CameraName": "center", "VehicleName": "Drone_1", "Visible": true},
+    		{"WindowID": 2, "ImageType": 5, "CameraName": "right", "VehicleName": "Drone_1", "Visible": true}
+  		]
+
+}
