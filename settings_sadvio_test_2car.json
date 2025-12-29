@@ -1,0 +1,146 @@
+{
+	"SettingsVersion": 1.2,
+	"SimMode": "Car",
+        "#ViewMode": "NoDisplay",
+	"#PawnPaths": {
+    "BareboneCar": {"PawnBP": "Class'/AirSim/VehicleAdv/Vehicle/VehicleAdvPawn.VehicleAdvPawn_C'"},
+    "DefaultCar": {"PawnBP": "Class'/AirSim/VehicleAdv/SUV/SuvCarPawn.SuvCarPawn_C'"}
+	},
+	"ClockSpeed": 1,
+	"Vehicles": {
+	  "Car1": {
+		"VehicleType": "PhysXCar",
+		"#PawnPath": "BareboneCar",
+		"X": 0, "Y": -2, "Z": 0,
+		"AllowAPIAlways": false,
+        "RC": {
+            "RemoteControlID": 0,      
+            "AllowAPIWhenDisconnected": true
+		},
+		"Cameras": {
+				"camera_left": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 640,
+				      "Height": 480,
+				      "FOV_Degrees": 90,
+				      "#DepthOfFieldFstop": 2.8,
+				      "#DepthOfFieldFocalDistance": 200.0, 
+				      "#DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5,
+					  "Compress": false
+				    }
+				  ],
+				  "X": 2.00, "Y": -0.10, "Z": -1.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				},
+				"camera_right": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 640,
+				      "Height": 480,
+				      "FOV_Degrees": 90,
+				      "#DepthOfFieldFstop": 2.8,
+				      "#DepthOfFieldFocalDistance": 200.0, 
+				      "#DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5,
+					  "Compress": false
+				    }
+				  ],
+				  "X": 2.00, "Y": 0.10, "Z": -1.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				}
+
+			},
+		"Sensors": {
+			"Lidar1": {
+                    "SensorType": 6,
+					"Enabled" : true,
+                    "NumberOfChannels": 64,
+                    "RotationsPerSecond": 20,
+                    "PointsPerSecond": 300000,
+                    "X": 0, "Y": 0, "Z": -1,
+                    "Roll": 0, "Pitch": 0, "Yaw" : 0,
+                    "VerticalFOVUpper": -15,
+                    "VerticalFOVLower": 15,
+                    "HorizontalFOVStart": -180,
+                    "HorizontalFOVEnd": 180,
+                    "DrawDebugPoints": false,
+                    "DataFrame": "SensorLocalFrame"
+                },
+			"IMU1": {
+                    "SensorType": 2,
+                    "Enabled": true,
+					"AngularRandomWalk": 0.3,
+        			"GyroBiasStabilityTau": 500,
+        			"GyroBiasStability": 4.6,
+        			"VelocityRandomWalk": 0.24,
+        			"AccelBiasStabilityTau": 800,
+        			"AccelBiasStability": 36
+			}
+		}
+	  },
+	  "Car2": {
+		"VehicleType": "PhysXCar",
+		"X": 0, "Y": 2, "Z": 0,
+		"Cameras": {
+				"camera": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 648,
+				      "Height": 480,
+				      "FOV_Degrees": 90,
+				      "#DepthOfFieldFstop": 2.8,
+				      "#DepthOfFieldFocalDistance": 200.0, 
+				      "#DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5,
+					  "Compress": false
+				    }
+				  ],
+				  "X": 2.00, "Y": 0, "Z": -1.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				}
+			},
+		"Sensors": {
+				"Lidar2": {
+                    "SensorType": 6,
+                    "Enabled" : true,
+                    "NumberOfChannels": 50,
+                    "RotationsPerSecond": 10,
+                    "PointsPerSecond": 100000,
+                    "X": 0, "Y": 0, "Z": -1,
+                    "Roll": 0, "Pitch": 0, "Yaw" : 0,
+                    "VerticalFOVUpper": -2,
+                    "VerticalFOVLower": 15,
+                    "HorizontalFOVStart": -20,
+                    "HorizontalFOVEnd": 20,
+                    "DrawDebugPoints": false,
+                    "DataFrame": "SensorLocalFrame"
+                },
+                "IMU2": {
+                    "SensorType": 2,
+                    "Enabled": true
+                    }
+
+		}
+		
+	  }  
+	},
+	"RpcEnabled": true,
+	"UnrealEngine": {
+        "PixelFormatOverride": [
+            {
+                "ImageType": 0,
+                "PixelFormat": 10
+            }
+        ]
+    }
+
+  }
+  

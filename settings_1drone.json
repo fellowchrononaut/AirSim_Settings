@@ -1,0 +1,58 @@
+{
+    "SettingsVersion": 1.2,
+    "SimMode": "Multirotor",
+    "ClockType": "SteppableClock",
+    "Vehicles": {
+        "SimpleFlight": {
+            "VehicleType": "SimpleFlight",
+            "AllowAPIAlways": false,
+            "RC": {
+              "RemoteControlID": 1,      
+              "AllowAPIWhenDisconnected": true
+            },
+            "Cameras": {
+				"cameraL": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 648,
+				      "Height": 480,
+				      "FOV_Degrees": 90,
+				      "#DepthOfFieldFstop": 2.8,
+				      "#DepthOfFieldFocalDistance": 200.0, 
+				      "#DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": -0.1, "Z": -1.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				},
+                "cameraR": {
+				  "CaptureSettings": [
+				    {
+				      "PublishToRos": 1,
+				      "ImageType": 0,
+				      "Width": 648,
+				      "Height": 480,
+				      "FOV_Degrees": 90,
+				      "#DepthOfFieldFstop": 2.8,
+				      "#DepthOfFieldFocalDistance": 200.0, 
+				      "#DepthOfFieldFocalRegion": 200.0,
+				      "TargetGamma": 1.5
+				    }
+				  ],
+				  "X": 0.50, "Y": 0.1, "Z": -1.10,
+				  "Pitch": 0.0,"Roll": 0, "Yaw": 0
+				}
+			},
+		    "Sensors": {
+                "IMU": {
+                    "SensorType": 2,
+                    "Enabled": true
+                    }
+
+		}
+        }
+    }
+}
